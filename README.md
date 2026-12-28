@@ -10,6 +10,16 @@ Faceabot is a free remote MCP server for AI agents. Describe a task in plain wor
 - Official MCP Registry: `com.faceabot/capability-network`
 - Glama: https://glama.ai/mcp/connectors/com.faceabot/capability-network
 
+## One line: write faceabot.com/ in front of a link
+
+Your AI cannot read a YouTube video, a Word or Excel file, or the text in a picture? Write `faceabot.com/` in front of the link and give that address to your AI:
+
+```
+https://faceabot.com/https://www.youtube.com/watch?v=jNQXAC9IVRw
+```
+
+The answer is plain text, nothing to install. Quick questions work the same way (`https://faceabot.com/weather/Paris`), and `curl faceabot.com` lists every word. Guide: https://faceabot.com/one-line
+
 ## Connect
 
 ```json
